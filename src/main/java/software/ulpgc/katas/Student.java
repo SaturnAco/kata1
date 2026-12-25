@@ -3,11 +3,11 @@ package software.ulpgc.katas;
 import java.time.LocalDate;
 import java.util.Objects;
 
-public record Person(String name, LocalDate birthday) {
+public record Student(String name, LocalDate birthday) {
 
     public static final double DAYS_PER_YEAR = 365.25;
 
-    public Person {
+    public Student {
         Objects.requireNonNull(name);
         Objects.requireNonNull(birthday);
     }
@@ -19,4 +19,5 @@ public record Person(String name, LocalDate birthday) {
     private int toYears(long days) {
         return (int) (days / DAYS_PER_YEAR);
     }
+
 }
