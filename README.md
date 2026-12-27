@@ -51,15 +51,6 @@ pom.xml
 
 Los commits de cada repetición llevan el prefijo `Rep 1:`, `Rep 2:` o `Rep 3:`.
 
-## Verificación manual
-
-- [ ] `Main` se ejecuta y la edad coincide con la esperada.
-- [ ] Breakpoint en el constructor: se observan `name` y `birthday`.
-- [ ] Breakpoint en `age()`: se entra en `toYears` y se observa `days`.
-- [ ] Refactorización `ToYears` a `toYears` con `Shift+F6`.
-- [ ] Existen las ramas `main` y `develop` en GitHub.
-- [ ] El clon limpio compila y se ejecuta.
-
 ## Atajos usados
 
 | Atajo | Uso |
